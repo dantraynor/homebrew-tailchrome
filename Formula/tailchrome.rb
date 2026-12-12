@@ -80,7 +80,11 @@ class Tailchrome < Formula
       chrome = testpath/".config/google-chrome/NativeMessagingHosts/com.tailscale.browserext.chrome.json"
       firefox = testpath/".mozilla/native-messaging-hosts/com.tailscale.browserext.firefox.json"
     end
-    expected_path = supports_install_command ? (opt_bin/"tailscale-browser-ext").to_s : runtime.to_s
+    expected_path = if supports_install_command
+      (opt_bin/"tailscale-browser-ext").to_s
+    else
+      runtime.to_s
+    end
     assert_equal expected_path, JSON.parse(chrome.read).fetch("path")
     assert_equal ["chrome-extension://bhfeceecialgilpedkoflminjgcjljll/"],
                  JSON.parse(chrome.read).fetch("allowed_origins")
