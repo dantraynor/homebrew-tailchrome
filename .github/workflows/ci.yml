@@ -41,6 +41,7 @@ jobs:
         if: runner.os == 'macOS'
         run: |
           set -euo pipefail
+          brew trust --cask dantraynor/tailchrome/tailchrome
           brew style --cask dantraynor/tailchrome/tailchrome
           brew info --cask --json=v2 dantraynor/tailchrome/tailchrome
           brew fetch --cask dantraynor/tailchrome/tailchrome
