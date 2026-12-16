@@ -1,8 +1,8 @@
 class Tailchrome < Formula
   desc "Browser native messaging host for Tailscale networks"
   homepage "https://github.com/dantraynor/tailchrome"
-  url "https://github.com/dantraynor/tailchrome/archive/refs/tags/v0.1.15.tar.gz"
-  sha256 "a9e242f0059c6f5756e628ff5f219220f57d2e585a0ef4d7b70e490701aa284c"
+  url "https://github.com/dantraynor/tailchrome/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "04b6190f85a11f4d72806a943449ae567846ea0019a35cac2f715608b7745971"
   license "MIT"
 
   depends_on "go" => :build
