@@ -1,6 +1,6 @@
 cask "tailchrome" do
-  version "0.1.15"
-  sha256 "a424f230254c3551ef6d721471602282293587e057fc762f801f14d11c1fdb90"
+  version "0.2.1"
+  sha256 "b401bc5778a5266525d37008d973386d87e05068a8bd7224f8213bc465f761b3"
 
   url "https://github.com/dantraynor/tailchrome/releases/download/v#{version}/tailchrome-helper-macos.pkg"
   name "Tailchrome Helper"
