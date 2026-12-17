@@ -4,6 +4,7 @@ Install the [Tailchrome](https://github.com/dantraynor/tailchrome) native helper
 
 ```sh
 brew tap dantraynor/tailchrome
+brew trust dantraynor/tailchrome
 
 # macOS: signed, notarized installer
 brew install --cask dantraynor/tailchrome/tailchrome
