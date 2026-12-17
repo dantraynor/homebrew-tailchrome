@@ -24,6 +24,10 @@ jobs:
       - name: Add Linux Homebrew to PATH
         if: runner.os == 'Linux'
         run: echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
+      - name: Refresh Homebrew metadata
+        # Runner images can ship a stale formula cache, such as an older Go
+        # than the release requires. Test against what users install.
+        run: brew update
       - name: Tap the checkout under test
         run: |
           set -euo pipefail
